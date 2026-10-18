@@ -147,6 +147,7 @@ htmlcov/
 # =========================
 .DS_Store
 .DS_Store?
+__MACOSX/
 ._*
 .Spotlight-V100
 .Trashes
@@ -168,3 +169,7 @@ temp/
 # =========================
 reports/local/
 profiling/
+
+
+
+

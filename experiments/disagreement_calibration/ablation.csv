@@ -1,0 +1,15 @@
+Period,Division,Candidate,Games,Brier
+2015-2025,M,V7 incumbent,669,0.184596221283
+2015-2025,M,V8 nested disagreement correction,669,0.184518304214
+2015-2025,W,V7 incumbent,646,0.135245199715
+2015-2025,W,10% V3 women diagnostic,646,0.135233194728
+2015-2025,W,Nested V3 women bag,646,0.135250375458
+2015-2025,M,2.5% seed-prior diagnostic,669,0.184671582786
+2015-2025,W,10% women temperature diagnostic,646,0.135240888364
+2021-2025,M,V7 incumbent,334,0.192551105900
+2021-2025,M,V8 nested disagreement correction,334,0.192400270192
+2021-2025,W,V7 incumbent,331,0.134484775525
+2021-2025,W,10% V3 women diagnostic,331,0.134449365736
+2021-2025,W,Nested V3 women bag,331,0.134494876825
+2021-2025,M,2.5% seed-prior diagnostic,334,0.192526843870
+2021-2025,W,10% women temperature diagnostic,331,0.134453193603

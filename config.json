@@ -1,0 +1,7 @@
+{
+  "target_season": 2026,
+  "default_mode": "replay",
+  "tree_backend": "lightgbm",
+  "threads": 2,
+  "reference_comparison_tolerance": 1e-10
+}
