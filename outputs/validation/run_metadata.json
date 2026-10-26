@@ -1,0 +1,56 @@
+{
+  "mode": "replay",
+  "integrity": {
+    "rows": 132133,
+    "all_checks_passed": true
+  },
+  "comparisons": {
+    "final": {
+      "rows": 132133,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.0,
+      "mean_absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "within_tolerance": true,
+      "exact_values": true
+    }
+  },
+  "matches_archived_final": true,
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "joblib": "1.5.3"
+  },
+  "stages": {
+    "mode": "replay",
+    "inputs": {
+      "official_csvs": 35,
+      "detail": "Replay uses preserved men's-calibrated predictions; base models are not retrained."
+    },
+    "base_training": {
+      "skipped": true,
+      "reason": "Saved probabilities selected explicitly."
+    },
+    "blend": {
+      "skipped": true,
+      "reason": "The saved replay inputs already include this stage."
+    },
+    "men_calibration": {
+      "skipped": true,
+      "reason": "Preserved men's-calibrated probabilities are used unchanged."
+    },
+    "women_calibration": {
+      "stage": "women_calibration",
+      "submission_path": "/mnt/data/sc4000_edit/SC4000/outputs/submission.csv",
+      "rows": 132133,
+      "changed_rows": 2278,
+      "historical_brier": 0.13501072311233142,
+      "all_checks_passed": true,
+      "maximum_save_reload_difference": 1.1102230246251565e-16
+    }
+  }
+}

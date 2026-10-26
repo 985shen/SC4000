@@ -1,0 +1,9 @@
+Period,Division,Candidate,Games,Brier,V9Brier,GainVsV9,Exposure,NestedSelectionSafe,SelectedForV10,MeanAbsoluteMovement,MaximumAbsoluteMovement,Note
+2015-2025,W,V9 incumbent,646,0.13524519971452323,0.13524519971452323,0.0,0.0,True,False,0.0,0.0,Frozen V9 anchor
+2021-2025,W,V9 incumbent,331,0.13448477552493995,0.13448477552493995,0.0,0.0,True,False,0.0,0.0,Frozen V9 anchor
+2015-2025,W,Linear odd-logit control,646,0.1353212337698578,0.13524519971452323,-7.603405533457286e-05,0.5,True,False,0.0017788894937049364,0.0062997392504352545,Same women-only confidence-calibration mechanism; expanding prior-season fit
+2021-2025,W,Linear odd-logit control,331,0.13459751773788178,0.13448477552493995,-0.00011274221294182984,0.5,True,False,0.0016516345650371828,0.005126944452629734,Same women-only confidence-calibration mechanism; expanding prior-season fit
+2015-2025,W,Bounded-center term only,646,0.13530924058434565,0.13524519971452323,-6.404086982242374e-05,0.5,True,False,0.002908427762281423,0.009950547593232162,Same women-only confidence-calibration mechanism; expanding prior-season fit
+2021-2025,W,Bounded-center term only,331,0.13425772448286177,0.13448477552493995,0.00022705104207818017,0.5,True,False,0.0033717529815405762,0.009950547593232162,Same women-only confidence-calibration mechanism; expanding prior-season fit
+2015-2025,W,Two-term odd rational calibrator,646,0.13501072311233142,0.13524519971452323,0.00023447660219180766,0.5,True,True,0.0033462188638522026,0.009950547593232162,Same women-only confidence-calibration mechanism; expanding prior-season fit
+2021-2025,W,Two-term odd rational calibrator,331,0.13397741765307222,0.13448477552493995,0.0005073578718677307,0.5,True,True,0.004321386625340629,0.009950547593232162,Same women-only confidence-calibration mechanism; expanding prior-season fit

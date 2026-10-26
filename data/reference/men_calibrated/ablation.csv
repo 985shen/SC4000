@@ -1,0 +1,27 @@
+Period,Division,Candidate,Games,Brier,V7Brier,GainVsV7,Exposure,NestedSelectionSafe,SelectedForV9,MeanAbsoluteMovement,MaximumAbsoluteMovement,Note
+2015-2025,M,V7 incumbent,669,0.184596221283,0.184596221283,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2021-2025,M,V7 incumbent,334,0.192551105900,0.192551105900,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2015-2025,M,Nested Massey-context residual (10% exposure),669,0.184548881077,0.184596221283,0.000047340206,0.100000000000,True,False,0.000508411447,0.001249885734,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (10% exposure),334,0.192481378289,0.192551105900,0.000069727611,0.100000000000,True,False,0.000738888080,0.001249885734,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Nested Massey-context residual (25% exposure),669,0.184479646026,0.184596221283,0.000116575257,0.250000000000,True,False,0.001271028618,0.003124714334,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (25% exposure),334,0.192379410646,0.192551105900,0.000171695255,0.250000000000,True,False,0.001847220201,0.003124714334,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Nested Massey-context residual (50% exposure),669,0.184368988295,0.184596221283,0.000227232988,0.500000000000,True,True,0.002542057235,0.006249428668,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (50% exposure),334,0.192216461302,0.192551105900,0.000334644598,0.500000000000,True,True,0.003694440402,0.006249428668,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Nested Massey-context residual (100% exposure),669,0.184165425412,0.184596221283,0.000430795871,1.000000000000,True,False,0.005084114471,0.012498857337,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (100% exposure),334,0.191916800349,0.192551105900,0.000634305552,1.000000000000,True,False,0.007388880804,0.012498857337,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Isolated V6 Elo/Massey (5% exposure),669,0.184579621749,0.184596221283,0.000016599534,0.050000000000,True,False,0.001843159034,0.012679032410,Rejected secondary diversity component
+2021-2025,M,Isolated V6 Elo/Massey (5% exposure),334,0.192468495498,0.192551105900,0.000082610402,0.050000000000,True,False,0.001780670935,0.009837394633,Rejected secondary diversity component
+2015-2025,M,Isolated V6 Elo/Massey (10% exposure),669,0.184575013870,0.184596221283,0.000021207412,0.100000000000,True,False,0.003686318069,0.025358064820,Rejected secondary diversity component
+2021-2025,M,Isolated V6 Elo/Massey (10% exposure),334,0.192397087339,0.192551105900,0.000154018561,0.100000000000,True,False,0.003561341869,0.019674789267,Rejected secondary diversity component
+2015-2025,M,Bundled V8 disagreement correction,669,0.184518304214,0.184596221283,0.000077917069,,True,False,0.000462039611,0.015323779412,Closed branch: small OOF effect and worse supplied public-leaderboard result
+2021-2025,M,Bundled V8 disagreement correction,334,0.192400270192,0.192551105900,0.000150835708,,True,False,0.000865860636,0.015323779412,Closed branch: small OOF effect and worse supplied public-leaderboard result
+2015-2025,W,V7 incumbent,646,0.135245199715,0.135245199715,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2021-2025,W,V7 incumbent,331,0.134484775525,0.134484775525,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2015-2025,W,Nested shrunk temperature (5% exposure),646,0.135250176342,0.135245199715,-0.000004976628,0.050000000000,True,False,0.000113020728,0.000330846364,Rejected unless all locked gates pass
+2021-2025,W,Nested shrunk temperature (5% exposure),331,0.134493771130,0.134484775525,-0.000008995605,0.050000000000,True,False,0.000136384938,0.000330838322,Rejected unless all locked gates pass
+2015-2025,W,Nested shrunk temperature (10% exposure),646,0.135255207763,0.135245199715,-0.000010008049,0.100000000000,True,False,0.000226041456,0.000661692729,Rejected unless all locked gates pass
+2021-2025,W,Nested shrunk temperature (10% exposure),331,0.134502828521,0.134484775525,-0.000018052996,0.100000000000,True,False,0.000272769875,0.000661676644,Rejected unless all locked gates pass
+2015-2025,W,Fixed T=0.93 descriptive diagnostic,646,0.135116460215,0.135245199715,0.000128739500,1.000000000000,False,False,0.010037521288,0.016240131446,Descriptive only because temperature was informed by the full evaluation window
+2021-2025,W,Fixed T=0.93 descriptive diagnostic,331,0.134017610442,0.134484775525,0.000467165083,1.000000000000,False,False,0.009963489073,0.016240131446,Descriptive only because temperature was informed by the full evaluation window
+2015-2025,W,V3 women diagnostic (5% exposure),646,0.135237436136,0.135245199715,0.000007763579,0.050000000000,True,False,0.000899965324,0.005769856669,Small diagnostic effect; not selected
+2021-2025,W,V3 women diagnostic (5% exposure),331,0.134465579585,0.134484775525,0.000019195940,0.050000000000,True,False,0.000801698701,0.005299310842,Small diagnostic effect; not selected

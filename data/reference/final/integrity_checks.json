@@ -1,0 +1,44 @@
+{
+  "AllChecksPassed": true,
+  "CandidateAccepted": true,
+  "CanonicalLowerTeamIDFirst": true,
+  "ChangedMenRows": 0,
+  "ChangedRows": 2278,
+  "ChangedSeededWomenFieldRows": 2278,
+  "ChangedWomenNonFieldRows": 0,
+  "Columns": [
+    "ID",
+    "Pred"
+  ],
+  "ExactStage2IDOrder": true,
+  "ExactV9OOFRowOrder": true,
+  "FiniteProbabilities": true,
+  "GateChecks": {
+    "BestSeasonShare": true,
+    "BootstrapProbability": true,
+    "BroadGain": true,
+    "FieldMaximumMovement": true,
+    "FieldMeanMovement": true,
+    "PositiveMedianSeasonGain": true,
+    "RecentGain": true,
+    "SeasonsImproved": true,
+    "Symmetry": true
+  },
+  "LoadedCompetitionTables": [
+    "SampleSubmissionStage2.csv",
+    "WNCAATourneySeeds.csv"
+  ],
+  "MaximumSymmetryError": 2.220446049250313e-16,
+  "MenRows": 66430,
+  "No2026TournamentOutcomesLoaded": true,
+  "ProbabilitiesInUnitInterval": true,
+  "SeededWomenFieldPairRows": 2278,
+  "SeededWomenTeams": 68,
+  "SerializationMaximumAbsoluteError": 1.1102230246251565e-16,
+  "SubmissionRows": 132133,
+  "UnaffectedMenExactlyV9": true,
+  "UnaffectedWomenExactlyV9": true,
+  "UniqueIDs": true,
+  "V9ReportedKaggleBrier": 0.1273655,
+  "WomenRows": 65703
+}

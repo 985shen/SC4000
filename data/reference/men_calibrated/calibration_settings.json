@@ -1,0 +1,184 @@
+{
+  "configuration": {
+    "acceptance_thresholds": {
+      "best_season_positive_gain_share": 0.4,
+      "bootstrap_probability": 0.7,
+      "broad_gain": 0.0002,
+      "field_max_absolute_change": 0.03,
+      "field_mean_absolute_change": 0.005,
+      "median_season_gain": 0.0,
+      "recent_gain": 0.0001,
+      "seasons_improved": 6,
+      "symmetry_error": 1e-12
+    },
+    "bootstrap_replicates": 50000,
+    "evaluation_start_season": 2015,
+    "massey_day_window": [
+      128,
+      133
+    ],
+    "men_challenger_exposure": 0.5,
+    "men_feature_names": [
+      "BaseLogit",
+      "SignedSeedStrengthDifference",
+      "BaseLogitTimesAbsoluteSeedGap",
+      "MasseyConsensusDifference",
+      "MasseyMinusSeedResidualDifference",
+      "BaseLogitTimesMeanMasseyDispersion"
+    ],
+    "men_logit_correction_cap": 0.05,
+    "men_ridge_lambda": 0.001,
+    "minimum_meta_training_seasons": 3,
+    "random_seed": 20260830,
+    "recent_start_season": 2021,
+    "women_challenger_exposure": 0.1,
+    "women_temperature_grid": [
+      0.92,
+      0.95,
+      0.98,
+      1.0,
+      1.03
+    ],
+    "women_temperature_ridge": 0.002
+  },
+  "leakage_controls": {
+    "2026_outcomes_used": false,
+    "calibrators_fit_only_on_prior_oof_seasons": true,
+    "massey_data_latest_allowed_day": 133,
+    "outer_validation": "expanding whole tournament seasons",
+    "tournament_result_files_loaded": []
+  },
+  "selection": {
+    "final_men_model": {
+      "beta": [
+        0.0029993487471024435,
+        -0.1128083881543054,
+        -0.03758821534704212,
+        -0.024807858903869905,
+        0.15887743903116588,
+        0.2623902997211217
+      ],
+      "iterations": 31,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 0.18390945449112553,
+      "saturation_fraction": 0.6741405082212257,
+      "scale": [
+        1.432590212271034,
+        0.4956948019245719,
+        1.1413185927504192,
+        0.19937070436442775,
+        0.2988320014554098,
+        0.08966802268176101
+      ],
+      "success": true,
+      "training_base_brier": 0.18459622128254807,
+      "training_challenger_brier": 0.18380060074877744
+    },
+    "final_women_temperature": 0.92,
+    "final_women_temperature_table": [
+      {
+        "PenalizedObjective": 0.1351325224395934,
+        "Penalty": 1.3904985418529664e-05,
+        "Temperature": 0.92,
+        "TrainingBrier": 0.13511861745417486
+      },
+      {
+        "PenalizedObjective": 0.13513345681894492,
+        "Penalty": 5.262004098255856e-06,
+        "Temperature": 0.95,
+        "TrainingBrier": 0.13512819481484667
+      },
+      {
+        "PenalizedObjective": 0.13518480442025238,
+        "Penalty": 8.162987659147092e-07,
+        "Temperature": 0.98,
+        "TrainingBrier": 0.13518398812148646
+      },
+      {
+        "PenalizedObjective": 0.135245199714516,
+        "Penalty": 0.0,
+        "Temperature": 1.0,
+        "TrainingBrier": 0.135245199714516
+      },
+      {
+        "PenalizedObjective": 0.1353724323353172,
+        "Penalty": 1.747445579909464e-06,
+        "Temperature": 1.03,
+        "TrainingBrier": 0.1353706848897373
+      }
+    ],
+    "men_gate": {
+      "Accepted": true,
+      "Bootstrap": {
+        "BestSeasonPositiveGainShare": 0.3726466399142313,
+        "MeanGain": 0.00022755016217056637,
+        "Median": 0.0002234232338947429,
+        "P025": 2.8590198604684624e-05,
+        "P975": 0.0004467422930263604,
+        "ProbabilityPositive": 0.9881,
+        "Replicates": 50000,
+        "SeasonCount": 10
+      },
+      "BroadGain": 0.00022723298754570576,
+      "Checks": {
+        "BestSeasonShare": true,
+        "BootstrapProbability": true,
+        "BroadGain": true,
+        "FieldMaximumMovement": true,
+        "FieldMeanMovement": true,
+        "PositiveMedianSeasonGain": true,
+        "RecentGain": true,
+        "SeasonsImproved": true,
+        "Symmetry": true
+      },
+      "FieldMaximumAbsoluteChange": 0.006249666937885923,
+      "FieldMeanAbsoluteChange": 0.003317463465761839,
+      "MedianSeasonGain": 0.00013650281095438366,
+      "RecentGain": 0.00033464459823667747,
+      "SeasonLosses": 1,
+      "SeasonTies": 3,
+      "SeasonWins": 6,
+      "SymmetryError": 2.220446049250313e-16
+    },
+    "women_gate": {
+      "Accepted": false,
+      "Bootstrap": {
+        "BestSeasonPositiveGainShare": 0.5101781917020944,
+        "MeanGain": -1.0027666174850586e-05,
+        "Median": -9.878211057698448e-06,
+        "P025": -3.371963704281145e-05,
+        "P975": 1.2759979143855868e-05,
+        "ProbabilityPositive": 0.1996,
+        "Replicates": 50000,
+        "SeasonCount": 10
+      },
+      "BroadGain": -1.0008048873966224e-05,
+      "Checks": {
+        "BestSeasonShare": false,
+        "BootstrapProbability": false,
+        "BroadGain": false,
+        "FieldMaximumMovement": true,
+        "FieldMeanMovement": true,
+        "PositiveMedianSeasonGain": false,
+        "RecentGain": false,
+        "SeasonsImproved": false,
+        "Symmetry": true
+      },
+      "FieldMaximumAbsoluteChange": 0.0018657587584386404,
+      "FieldMeanAbsoluteChange": 0.0011210510094321856,
+      "MedianSeasonGain": 0.0,
+      "RecentGain": -1.805299620422085e-05,
+      "SeasonLosses": 4,
+      "SeasonTies": 4,
+      "SeasonWins": 2,
+      "SymmetryError": 2.220446049250313e-16
+    }
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "scipy": "1.17.0"
+  }
+}

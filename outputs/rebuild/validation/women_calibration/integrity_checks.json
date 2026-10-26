@@ -1,0 +1,9 @@
+{
+  "stage": "women_calibration",
+  "submission_path": "/mnt/data/sc4000_edit/SC4000/outputs/rebuild/submission.csv",
+  "rows": 132133,
+  "changed_rows": 2278,
+  "historical_brier": 0.13501073666970329,
+  "all_checks_passed": true,
+  "maximum_save_reload_difference": 1.1102230246251565e-16
+}

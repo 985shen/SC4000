@@ -67,7 +67,6 @@ config.local.*
 # Keep large/raw data out of Git by default.
 # Add explicit exceptions below if you intentionally version small files.
 # =========================
-data/
 input/
 inputs/
 raw_data/
@@ -90,7 +89,6 @@ downloads/
 # =========================
 # Model artifacts / checkpoints
 # =========================
-models/
 model/
 checkpoints/
 checkpoint/
@@ -109,7 +107,6 @@ artifacts/
 # =========================
 # Generated outputs / submissions
 # =========================
-outputs/
 output/
 predictions/
 submissions/

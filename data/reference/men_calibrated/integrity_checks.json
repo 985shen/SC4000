@@ -1,0 +1,45 @@
+{
+  "accepted_candidates": {
+    "men_massey_context_residual": true,
+    "women_shrunk_rolling_temperature": false
+  },
+  "all_checks_passed": true,
+  "checks": {
+    "CanonicalTeamOrder": true,
+    "Columns": true,
+    "DivisionCounts": true,
+    "ExactOfficialIdOrder": true,
+    "FiniteProbabilities": true,
+    "MenNonFieldRowsEqualV7": true,
+    "MenSymmetry": true,
+    "No2026TournamentOutcomesLoaded": true,
+    "NoDuplicateIds": true,
+    "NoMissingValues": true,
+    "ProbabilityBounds": true,
+    "ReloadMatchesMemory": true,
+    "RowCount": true,
+    "UnaffectedRowsEqualV7": true,
+    "V7Reconstructed": true,
+    "WomenRowsEqualV7": true,
+    "WomenSymmetry": true
+  },
+  "metrics": {
+    "changed_rows": 2278,
+    "historical_massey_fallback_matchups": 0,
+    "men_field_teams": 68,
+    "men_nonfield_rows_max_abs_error": 0.0,
+    "men_rows": 66430,
+    "men_symmetry_max_abs_error": 2.220446049250313e-16,
+    "possible_seeded_men_rows": 2278,
+    "possible_seeded_women_rows": 2278,
+    "reloaded_submission_max_abs_error": 5.551115123125783e-16,
+    "rows": 132133,
+    "submission_massey_fallback_matchups": 0,
+    "unaffected_rows_max_abs_error": 0.0,
+    "v7_reconstruction_max_abs_error": 5.000444502911705e-13,
+    "women_field_teams": 68,
+    "women_rows": 65703,
+    "women_rows_max_abs_error": 0.0,
+    "women_symmetry_max_abs_error": 2.220446049250313e-16
+  }
+}

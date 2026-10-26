@@ -1,0 +1,7 @@
+MinimumPriorTrainingSeasons,Period,Games,V9Brier,CandidateBrier,GainVsV9,SeasonWins,SeasonLosses,SeasonTies,MedianSeasonGain,SelectedConfiguration,Note
+2,2015-2025,646,0.13524519971452323,0.13501072311233142,0.00023447660219180766,6,2,2,0.00028301728765026124,True,Same fixed women-only mechanism; only the startup activation rule changes
+2,2021-2025,331,0.13448477552493995,0.13397741765307222,0.0005073578718677307,5,0,0,0.0005553364833651708,True,Same fixed women-only mechanism; only the startup activation rule changes
+3,2015-2025,646,0.13524519971452323,0.13511361518775014,0.00013158452677308752,5,2,3,0.0001250698647274756,False,Same fixed women-only mechanism; only the startup activation rule changes
+3,2021-2025,331,0.13448477552493995,0.13397741765307222,0.0005073578718677307,5,0,0,0.0005553364833651708,False,Same fixed women-only mechanism; only the startup activation rule changes
+4,2015-2025,646,0.13524519971452323,0.13501203878576182,0.00023316092876141115,5,1,4,0.0001250698647274756,False,Same fixed women-only mechanism; only the startup activation rule changes
+4,2021-2025,331,0.13448477552493995,0.13397741765307222,0.0005073578718677307,5,0,0,0.0005553364833651708,False,Same fixed women-only mechanism; only the startup activation rule changes

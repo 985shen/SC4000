@@ -1,0 +1,10 @@
+Check,Passed,Observed,Threshold
+BroadGain,True,0.00023447660219180766,>= 0.0002
+RecentGain,True,0.0005073578718677307,>= 0.0001
+PositiveMedianSeasonGain,True,0.00028301728765026124,> 0.0
+SeasonsImproved,True,6.0,>= 6
+BootstrapProbability,True,0.89928,>= 0.7
+BestSeasonShare,True,0.2835632305492021,<= 0.4
+FieldMeanMovement,True,0.004571855329507182,<= 0.005
+FieldMaximumMovement,True,0.009949067209509166,<= 0.03
+Symmetry,True,2.220446049250313e-16,<= 1e-12

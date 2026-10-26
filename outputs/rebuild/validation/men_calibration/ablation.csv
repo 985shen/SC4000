@@ -1,0 +1,21 @@
+Period,Division,Candidate,Games,Brier,V7Brier,GainVsV7,Exposure,NestedSelectionSafe,SelectedForV9,MeanAbsoluteMovement,MaximumAbsoluteMovement,Note
+2015-2025,M,V7 incumbent,669,0.184598613883,0.184598613883,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2021-2025,M,V7 incumbent,334,0.192550207623,0.192550207623,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2015-2025,M,Nested Massey-context residual (10% exposure),669,0.184556492945,0.184598613883,0.000042120937,0.100000000000,True,False,0.000512895570,0.001249885724,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (10% exposure),334,0.192490822653,0.192550207623,0.000059384971,0.100000000000,True,False,0.000748137764,0.001249885724,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Nested Massey-context residual (25% exposure),669,0.184495110418,0.184598613883,0.000103503465,0.250000000000,True,False,0.001282238925,0.003124714311,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (25% exposure),334,0.192404417881,0.192550207623,0.000145789743,0.250000000000,True,False,0.001870344410,0.003124714311,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Nested Massey-context residual (50% exposure),669,0.184397603217,0.184598613883,0.000201010666,0.500000000000,True,False,0.002564477850,0.006249428622,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (50% exposure),334,0.192267537084,0.192550207623,0.000282670539,0.500000000000,True,False,0.003740688821,0.006249428622,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,M,Nested Massey-context residual (100% exposure),669,0.184220577604,0.184598613883,0.000378036279,1.000000000000,True,False,0.005128955699,0.012498857244,Odd reversal features; no intercept; logit correction capped at 0.05
+2021-2025,M,Nested Massey-context residual (100% exposure),334,0.192020502331,0.192550207623,0.000529705292,1.000000000000,True,False,0.007481377642,0.012498857244,Odd reversal features; no intercept; logit correction capped at 0.05
+2015-2025,W,V7 incumbent,646,0.135245199715,0.135245199715,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2021-2025,W,V7 incumbent,331,0.134484775525,0.134484775525,0.000000000000,0.000000000000,True,False,0.000000000000,0.000000000000,Frozen anchor
+2015-2025,W,Nested shrunk temperature (5% exposure),646,0.135250176342,0.135245199715,-0.000004976628,0.050000000000,True,False,0.000113020728,0.000330846364,Rejected unless all locked gates pass
+2021-2025,W,Nested shrunk temperature (5% exposure),331,0.134493771130,0.134484775525,-0.000008995605,0.050000000000,True,False,0.000136384938,0.000330838322,Rejected unless all locked gates pass
+2015-2025,W,Nested shrunk temperature (10% exposure),646,0.135255207764,0.135245199715,-0.000010008049,0.100000000000,True,False,0.000226041456,0.000661692729,Rejected unless all locked gates pass
+2021-2025,W,Nested shrunk temperature (10% exposure),331,0.134502828521,0.134484775525,-0.000018052996,0.100000000000,True,False,0.000272769875,0.000661676644,Rejected unless all locked gates pass
+2015-2025,W,Fixed T=0.93 descriptive diagnostic,646,0.135116460215,0.135245199715,0.000128739500,1.000000000000,False,False,0.010037521288,0.016240131446,Descriptive only because temperature was informed by the full evaluation window
+2021-2025,W,Fixed T=0.93 descriptive diagnostic,331,0.134017610441,0.134484775525,0.000467165083,1.000000000000,False,False,0.009963489073,0.016240131446,Descriptive only because temperature was informed by the full evaluation window
+2015-2025,W,V3 women diagnostic (5% exposure),646,0.135237436139,0.135245199715,0.000007763576,0.050000000000,True,False,0.000899965330,0.005769856668,Small diagnostic effect; not selected
+2021-2025,W,V3 women diagnostic (5% exposure),331,0.134465579585,0.134484775525,0.000019195940,0.050000000000,True,False,0.000801698701,0.005299310842,Small diagnostic effect; not selected

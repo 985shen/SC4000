@@ -1,0 +1,139 @@
+{
+  "mode": "rebuild",
+  "integrity": {
+    "rows": 132133,
+    "all_checks_passed": true
+  },
+  "comparisons": {
+    "final": {
+      "rows": 132133,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.006307656113149984,
+      "mean_absolute_difference": 8.866292283060355e-05,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    },
+    "team_strength/stage2_predictions.csv": {
+      "rows": 132133,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.0008414767700437586,
+      "mean_absolute_difference": 5.073347460420855e-05,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    },
+    "team_strength/historical_oof.csv": {
+      "rows": 1315,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.0008766403531956235,
+      "mean_absolute_difference": 2.5149451265605862e-05,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    },
+    "seed_history/stage2_predictions.csv": {
+      "rows": 132133,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.000217173088106426,
+      "mean_absolute_difference": 1.2950019843702988e-05,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    },
+    "seed_history/historical_oof.csv": {
+      "rows": 1315,
+      "unevaluated_rows": 520,
+      "maximum_absolute_difference": 0.00024048032069420855,
+      "mean_absolute_difference": 8.987462358532666e-06,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    },
+    "men_calibrated/stage2_predictions.csv": {
+      "rows": 132133,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.006307656113149984,
+      "mean_absolute_difference": 8.86629228306027e-05,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    },
+    "men_calibrated/historical_oof.csv": {
+      "rows": 1315,
+      "unevaluated_rows": 0,
+      "maximum_absolute_difference": 0.006286249970999969,
+      "mean_absolute_difference": 0.0012905667214418253,
+      "tolerance": 1e-10,
+      "within_tolerance": false,
+      "exact_values": false
+    }
+  },
+  "matches_archived_final": false,
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "joblib": "1.5.3"
+  },
+  "stages": {
+    "mode": "rebuild",
+    "inputs": {
+      "official_csvs": 35,
+      "detail": "Raw-data features constructed; no saved probabilities used for training."
+    },
+    "base_training": {
+      "skipped": false,
+      "models": [
+        "team_strength.joblib",
+        "seed_history.joblib"
+      ],
+      "tree_backend": "lightgbm"
+    },
+    "blend": {
+      "stage": "blend",
+      "stage2_rows": 132133,
+      "historical_rows": 1315
+    },
+    "men_calibration": {
+      "stage": "men_calibration",
+      "rows": 132133,
+      "changed_rows": 0,
+      "men_candidate_accepted": false,
+      "women_candidate_accepted": false,
+      "all_checks_passed": true,
+      "checks": {
+        "RowCount": true,
+        "Columns": true,
+        "ExactOfficialIdOrder": true,
+        "NoDuplicateIds": true,
+        "NoMissingValues": true,
+        "FiniteProbabilities": true,
+        "ProbabilityBounds": true,
+        "CanonicalTeamOrder": true,
+        "DivisionCounts": true,
+        "V7Reconstructed": true,
+        "MenSymmetry": true,
+        "WomenSymmetry": true,
+        "UnaffectedRowsEqualV7": true,
+        "MenNonFieldRowsEqualV7": true,
+        "WomenRowsEqualV7": true,
+        "No2026TournamentOutcomesLoaded": true,
+        "ReloadMatchesMemory": true
+      },
+      "submission_path": "/mnt/data/sc4000_edit/SC4000/outputs/rebuild/predictions/men_calibrated/stage2_predictions.csv"
+    },
+    "women_calibration": {
+      "stage": "women_calibration",
+      "submission_path": "/mnt/data/sc4000_edit/SC4000/outputs/rebuild/submission.csv",
+      "rows": 132133,
+      "changed_rows": 2278,
+      "historical_brier": 0.13501073666970329,
+      "all_checks_passed": true,
+      "maximum_save_reload_difference": 1.1102230246251565e-16
+    }
+  }
+}

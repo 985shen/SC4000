@@ -1,0 +1,13 @@
+Check,Observed,Requirement,Passed
+Broad women's historical gain,0.00023446304503996207,>= 0.00020,True
+Recent women's historical gain,0.0005073578720566629,>= 0.00010,True
+Median complete-season gain,0.0002830172881458301,> 0,True
+Seasons improved,6.0,>= 6,True
+Season bootstrap probability of positive gain,0.89928,>= 0.70,True
+Largest positive-season contribution,0.2835364614427253,<= 0.40,True
+Mean field movement,0.004571855329507235,<= 0.005,True
+Maximum field movement,0.009949067209509166,<= 0.03,True
+Maximum symmetry error,2.220446049250313e-16,<= 1e-12,True
+Changed rows are exactly the eligible field rows,2278.0,= 2278,True
+Men's probabilities remain unchanged,0.0,= 0,True
+Non-field women's probabilities remain unchanged,0.0,= 0,True

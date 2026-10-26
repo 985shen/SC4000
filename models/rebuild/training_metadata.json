@@ -1,0 +1,15 @@
+{
+  "target_season": 2026,
+  "tree_backend": "lightgbm",
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "joblib": "1.5.3"
+  },
+  "origin": "fresh raw-data training run",
+  "historical_checkpoint": false
+}

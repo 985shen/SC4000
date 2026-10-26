@@ -1,0 +1,69 @@
+{
+  "men": {
+    "Accepted": false,
+    "Checks": {
+      "BroadGain": true,
+      "RecentGain": true,
+      "PositiveMedianSeasonGain": true,
+      "SeasonsImproved": true,
+      "BootstrapProbability": true,
+      "BestSeasonShare": false,
+      "FieldMeanMovement": true,
+      "FieldMaximumMovement": true,
+      "Symmetry": true
+    },
+    "BroadGain": 0.00020101066598185446,
+    "RecentGain": 0.00028267053906061435,
+    "SeasonWins": 6,
+    "SeasonLosses": 1,
+    "SeasonTies": 3,
+    "MedianSeasonGain": 0.00012512768194231083,
+    "FieldMeanAbsoluteChange": 0.003288284531134343,
+    "FieldMaximumAbsoluteChange": 0.006249667515741353,
+    "SymmetryError": 2.220446049250313e-16,
+    "Bootstrap": {
+      "Replicates": 50000,
+      "SeasonCount": 10,
+      "ProbabilityPositive": 0.97966,
+      "MeanGain": 0.000201341436011707,
+      "P025": 8.716190045981542e-06,
+      "Median": 0.00019721904896084026,
+      "P975": 0.0004251508862370782,
+      "BestSeasonPositiveGainShare": 0.4149832227633447
+    }
+  },
+  "women_rejected_temperature": {
+    "Accepted": false,
+    "Checks": {
+      "BroadGain": false,
+      "RecentGain": false,
+      "PositiveMedianSeasonGain": false,
+      "SeasonsImproved": false,
+      "BootstrapProbability": false,
+      "BestSeasonShare": false,
+      "FieldMeanMovement": true,
+      "FieldMaximumMovement": true,
+      "Symmetry": true
+    },
+    "BroadGain": -1.0008048874105002e-05,
+    "RecentGain": -1.805299620452616e-05,
+    "SeasonWins": 2,
+    "SeasonLosses": 4,
+    "SeasonTies": 4,
+    "MedianSeasonGain": 0.0,
+    "FieldMeanAbsoluteChange": 0.0011210510094321856,
+    "FieldMaximumAbsoluteChange": 0.0018657587584386404,
+    "SymmetryError": 2.220446049250313e-16,
+    "Bootstrap": {
+      "Replicates": 50000,
+      "SeasonCount": 10,
+      "ProbabilityPositive": 0.1996,
+      "MeanGain": -1.002766617496933e-05,
+      "P025": -3.371963704319576e-05,
+      "Median": -9.878211058130255e-06,
+      "P975": 1.2759979142995935e-05,
+      "BestSeasonPositiveGainShare": 0.5101781916779159
+    }
+  },
+  "women_temperature": 0.92
+}

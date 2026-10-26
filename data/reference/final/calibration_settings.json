@@ -1,0 +1,83 @@
+{
+  "Configuration": {
+    "AcceptanceThresholds": {
+      "best_season_positive_gain_share": 0.4,
+      "bootstrap_probability": 0.7,
+      "broad_gain": 0.0002,
+      "field_max_absolute_change": 0.03,
+      "field_mean_absolute_change": 0.005,
+      "median_season_gain": 0.0,
+      "recent_gain": 0.0001,
+      "seasons_improved": 6,
+      "symmetry_error": 1e-12
+    },
+    "BootstrapReplicates": 50000,
+    "ChallengerExposure": 0.5,
+    "EvaluationStartSeason": 2015,
+    "FeatureNames": [
+      "BaseLogit",
+      "BoundedCenterLogit"
+    ],
+    "LogitCorrectionCap": 0.08,
+    "MinMetaTrainSeasons": 2,
+    "RandomSeed": 20260830,
+    "RecentStartSeason": 2021,
+    "RidgeLambda": 0.0005
+  },
+  "FinalModel": {
+    "Coefficients": [
+      0.04625195966218471,
+      0.29677968558013057
+    ],
+    "FeatureScales": [
+      2.3910577948768488,
+      0.37030645550766905
+    ],
+    "Objective": 0.13475780345238042,
+    "OptimizerMessage": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "OptimizerMethod": "L-BFGS-B",
+    "OptimizerSuccess": true,
+    "SaturationFraction": 0.9566563467492261
+  },
+  "Gate": {
+    "Accepted": true,
+    "Bootstrap": {
+      "BestSeasonPositiveGainShare": 0.2835632305492021,
+      "MeanGain": 0.00023367162850048204,
+      "Median": 0.00024013247538682978,
+      "P025": -0.00013526556589343712,
+      "P975": 0.0005607011548296054,
+      "ProbabilityPositive": 0.89928,
+      "Replicates": 50000,
+      "SeasonCount": 10
+    },
+    "BroadGain": 0.00023447660219180766,
+    "Checks": {
+      "BestSeasonShare": true,
+      "BootstrapProbability": true,
+      "BroadGain": true,
+      "FieldMaximumMovement": true,
+      "FieldMeanMovement": true,
+      "PositiveMedianSeasonGain": true,
+      "RecentGain": true,
+      "SeasonsImproved": true,
+      "Symmetry": true
+    },
+    "FieldMaximumAbsoluteChange": 0.009949067209509166,
+    "FieldMeanAbsoluteChange": 0.004571855329507182,
+    "MedianSeasonGain": 0.00028301728765026124,
+    "RecentGain": 0.0005073578718677307,
+    "SeasonLosses": 2,
+    "SeasonTies": 2,
+    "SeasonWins": 6,
+    "SymmetryError": 2.220446049250313e-16
+  },
+  "V9ReportedKaggleBrier": 0.1273655,
+  "Versions": {
+    "NumPy": "2.3.5",
+    "Pandas": "2.2.3",
+    "Platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+    "Python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "SciPy": "1.17.0"
+  }
+}
