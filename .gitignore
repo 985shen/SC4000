@@ -69,8 +69,8 @@ config.local.*
 # =========================
 input/
 inputs/
+data/raw
 raw_data/
-raw/
 datasets/
 dataset/
 downloads/
@@ -95,7 +95,7 @@ checkpoint/
 artifacts/
 *.pkl
 *.pickle
-*.joblib
+# *.joblib
 *.pt
 *.pth
 *.ckpt
@@ -108,9 +108,7 @@ artifacts/
 # Generated outputs / submissions
 # =========================
 output/
-predictions/
 submissions/
-submission.csv
 submission_*.csv
 *_submission.csv
 predictions.csv
