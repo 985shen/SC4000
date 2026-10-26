@@ -107,11 +107,8 @@ ax.axhline(0,color=INK,lw=.75);ax.set_xticks(x,[str(y)[-2:] for y in s.Season]);
 ax.set_ylabel('Brier gain (×10⁻³)');ax.set_ylim(-1.25,1.25);ax.grid(axis='y',color=GRID,lw=.6);ax.set_axisbelow(True)
 fig.tight_layout(pad=.5);save('figure7_seasons.png',fig)
 
-# Figure 8: confidence bands.
-fig,ax=plt.subplots(figsize=(3.30,1.95));lab=['Extreme','Strong','Moderate','Near 0.5'];gain=conf.GainVsV9.to_numpy()*1e4;yy=np.arange(4)[::-1]
-ax.barh(yy,gain,color=[NAVY if v>=0 else RED for v in gain],height=.65)
-ax.axvline(0,color=INK,lw=.8);ax.set_yticks(yy,lab);ax.set_xlabel('Brier gain (×10⁻⁴)');ax.grid(axis='x',color=GRID,lw=.65);ax.set_axisbelow(True)
-fig.tight_layout(pad=.5);save('figure8_confidence.png',fig)
+# The existing confidence bands are combined with a five-bin reliability
+# diagnostic by calibration_visualizations.py below.
 
 
 # Additional EDA figures for Section 2. All calculations are made from the
@@ -302,4 +299,6 @@ def build_eda_figures():
 
 if __name__ == '__main__':
     build_eda_figures()
-    print(f'Generated 11 figures in {F}')
+    from calibration_visualizations import generate as generate_calibration_visualizations
+    generated = generate_calibration_visualizations(F)
+    print(f'Generated 13 report figures in {F} (including {len(generated)} calibration diagnostics)')

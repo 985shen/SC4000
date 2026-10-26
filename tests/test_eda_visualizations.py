@@ -55,12 +55,13 @@ def test_team_feature_correlations_are_valid():
 
 
 def test_all_visualizations_exist_and_open():
-    """All 11 charts and diagrams remain valid PNGs after removing report code."""
+    """All 13 charts and diagrams remain valid PNGs without report-building code."""
     expected = [
         "eda_seed_upsets.png", "eda_scoring_margins.png", "eda_feature_correlations.png",
         "figure1_features.png", "figure2_pipeline.png", "figure3_temporal.png",
         "figure4_gains.png", "figure5_models.png", "figure6_ablation.png",
         "figure7_seasons.png", "figure8_confidence.png",
+        "calibration_probability_curve.png", "bootstrap_brier_distribution.png",
     ]
     assert {p.name for p in FIGS.glob("*.png")} == set(expected)
     for filename in expected:
@@ -75,10 +76,11 @@ def test_figures_regenerate_without_word_report(tmp_path):
     assert not (ROOT / "report").exists()
     command = [sys.executable, str(ROOT / "visualizations/create_report_figures.py")]
     result = subprocess.run(command, cwd=tmp_path, capture_output=True, text=True, check=True)
-    assert "Generated 11 figures" in result.stdout
+    assert "Generated 13 report figures" in result.stdout
     assert {p.name for p in FIGS.glob("*.png")} == {
         "eda_seed_upsets.png", "eda_scoring_margins.png", "eda_feature_correlations.png",
         "figure1_features.png", "figure2_pipeline.png", "figure3_temporal.png",
         "figure4_gains.png", "figure5_models.png", "figure6_ablation.png",
         "figure7_seasons.png", "figure8_confidence.png",
+        "calibration_probability_curve.png", "bootstrap_brier_distribution.png",
     }
