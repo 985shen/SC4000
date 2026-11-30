@@ -1,42 +1,74 @@
-# Run the tournament predictions
+# Predicting the 2026 NCAA basketball tournaments
 
-Use Python 3.13. From the extracted `SC4000` folder, run:
+SC4000 estimates the probability that each team would win a given matchup in the men's and women's NCAA tournaments. The 2026 submission covers 132,133 possible matchups. Each row contains an `ID` and a `Pred`. For example, a `Pred` of `0.70` for `2026_1101_1102` would give team 1101, the lower-ID team, a 70% chance of beating team 1102.
+
+## How the predictions are built
+
+In **rebuild** mode, the pipeline trains two models on historical games. One estimates team strength and the other uses tournament seed history. The pipeline averages their probabilities and evaluates a calibration adjustment for the men's games. **Replay** starts from the archived predictions at that point. Both modes then fit the women's calibration and validate the submission.
+
+```mermaid
+flowchart TD
+    Raw["35 competition CSVs"] --> Features["Rebuild matchup features"]
+    Features --> Strength["Team-strength model"]
+    Features --> Seed["Seed-history model"]
+    Strength --> Blend["Average predicted probabilities"]
+    Seed --> Blend
+    Blend --> Men["Evaluate men's calibration"]
+    Men --> Women["Fit and apply women's calibration"]
+    Replay["Replay archived predictions after men's calibration"] --> Women
+    Raw --> Women
+    Women --> Output["Write submission.csv"]
+    Output --> Verify["Validate matchup IDs and probabilities"]
+```
+
+## Run the predictions
+
+From the repository root, use Python 3.13 and Git LFS. The LFS step downloads the Massey rankings CSV. Both modes require the full dataset.
 
 ```bash
+git lfs install --local
+git lfs pull
 python -m pip install -r requirements.txt
 jupyter lab main.ipynb
 ```
 
-## Replay
+Set `MODE` in the first code cell of the notebook, restart the kernel, and run all cells in order.
 
-In the first code cell, set:
+| Mode | When to use it | Prediction file |
+| --- | --- | --- |
+| `"replay"` (default) | Reproduce the archived submission using saved base predictions. | `outputs/submission.csv` |
+| `"rebuild"` | Train the models from raw data. Rebuilt probabilities can differ from the archive. | `outputs/rebuild/submission.csv` |
 
-```python
-MODE = "replay"
-```
+The same pipeline runs from the command line with `python -m src.pipeline --mode replay` or `python -m src.pipeline --mode rebuild`.
 
-Run all cells from top to bottom. This reuses the saved base predictions and
-refits the final women's calibration. The prediction CSV is:
+## Results and calibration
 
-```text
-outputs/submission.csv
-```
+Replay reproduced all 132,133 archived probabilities exactly. To evaluate forecast quality on historical games, the project uses the Brier score, the mean squared difference between the predicted win probability and the outcome (1 for a win, 0 for a loss). Lower scores are better.
 
-## Rebuild
+Across 646 women's tournament games from 2015 through 2025, calibration lowered the historical Brier score from 0.13525 to 0.13501. The improvement varied by period. [Historical validation results](data/reference/final/validation.csv)
 
-Change the same cell to:
+![Brier score improvement by confidence level and observed win rates before and after calibration](visualizations/figures/figure8_confidence.png)
 
-```python
-MODE = "rebuild"
-```
+In panel A, bars to the right of zero indicate a lower Brier score after calibration.
+Panel B groups 646 historical women's tournament games by their original predicted win probability.
+For each group, the circle and square show the mean prediction before and after calibration.
+The dashed diagonal marks agreement with the observed win rate. For example, a well-calibrated
+70% prediction corresponds to a win in about seven out of ten games.
 
-Restart the kernel and run all cells from top to bottom. This trains from
-`data/raw/`, blends the predictions, and evaluates the calibration steps.
-The prediction CSV is:
+## Explore the project
 
-```text
-outputs/rebuild/submission.csv
-```
+- Run the workflow one stage at a time in the [prediction notebook](main.ipynb).
+- Follow how each stage selects its inputs and writes its outputs in the [Python pipeline](src/pipeline.py).
+- Explore alternative modeling approaches in the [experiment notebooks](experiments/) and inspect the [evaluation figures](visualizations/figures/).
 
-Rebuilt predictions can differ from the saved historical predictions.
-Both CSVs contain `ID` and `Pred`, where `Pred` is the lower-ID team's win probability.
+## Dataset
+
+The dataset is sourced from the [Kaggle March Machine Learning Mania 2026 competition](https://www.kaggle.com/competitions/march-machine-learning-mania-2026).
+
+
+
+The competition dataset is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) licence](https://creativecommons.org/licenses/by/4.0/).
+
+
+
+The original raw data files are redistributed without modification. All credit belongs to the respective original data providers.
