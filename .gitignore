@@ -69,7 +69,7 @@ config.local.*
 # =========================
 input/
 inputs/
-data/raw
+#data/raw
 raw_data/
 datasets/
 dataset/

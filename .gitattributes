@@ -1,4 +1,4 @@
 # Preserve official CSV bytes and serialize fitted models as binary files.
 data/raw/*.csv -text
 models/**/*.joblib -text
-# data/raw/MMasseyOrdinals.csv filter=lfs diff=lfs merge=lfs -text
+data/raw/MMasseyOrdinals.csv filter=lfs diff=lfs merge=lfs -text
