@@ -23,11 +23,9 @@ flowchart TD
 
 ## Run the predictions
 
-From the repository root, use Python 3.13 and Git LFS. The LFS step downloads the Massey rankings CSV. Both modes require the full dataset.
+Both modes require all 35 competition CSVs. Download and extract them as described under [Dataset](#dataset), then run these commands from the repository root using Python 3.13.
 
 ```bash
-git lfs install --local
-git lfs pull
 python -m pip install -r requirements.txt
 jupyter lab main.ipynb
 ```
@@ -63,12 +61,10 @@ The dashed diagonal marks agreement with the observed win rate. For example, a w
 
 ## Dataset
 
-The dataset is sourced from the [Kaggle March Machine Learning Mania 2026 competition](https://www.kaggle.com/competitions/march-machine-learning-mania-2026).
-
-
+1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data). Sign in and accept the competition rules if prompted, then download the competition archive.
+2. Create `data/raw/` in the repository root and extract the 35 CSVs directly into it. For example, `data/raw/SampleSubmissionStage2.csv` and `data/raw/MMasseyOrdinals.csv` should both exist.
+3. After installing the Python dependencies, run `python -m pytest -q tests/test_inputs.py` from the repository root to check the dataset.
 
 The competition dataset is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) licence](https://creativecommons.org/licenses/by/4.0/).
 
-
-
-The original raw data files are redistributed without modification. All credit belongs to the respective original data providers.
+The raw CSVs stay local to your checkout. All credit belongs to the respective original data providers.
