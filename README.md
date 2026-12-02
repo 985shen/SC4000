@@ -23,7 +23,9 @@ flowchart TD
 
 ## Run the predictions
 
-Both modes require all 35 competition CSVs. Download and extract them as described under [Dataset](#dataset), then run these commands from the repository root using Python 3.13.
+Before running replay or rebuild, download the competition archive from the [Kaggle data page](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data). Create `data/raw/` at the repository root and extract all 35 CSV files directly into it.
+
+Then run these commands from the repository root using Python 3.13.
 
 ```bash
 python -m pip install -r requirements.txt
