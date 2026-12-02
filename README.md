@@ -32,6 +32,12 @@ flowchart TD
     Output --> Verify["Validate matchup IDs and probabilities"]
 ```
 
+## Dataset
+
+1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data).
+2. Create `data/raw/` in the repository root and extract the 35 CSVs into it.
+3. After installing the Python dependencies, run `python -m pytest -q tests/test_inputs.py` from the repository root to check the dataset.
+
 ## Run the predictions
 
 Before running replay or rebuild, download the competition archive from the [Kaggle data page](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data). Create `data/raw/` at the repository root and extract all 35 CSV files directly into it.
@@ -71,9 +77,3 @@ The dashed diagonal marks agreement with the observed win rate. For example, a w
 - Run the workflow one stage at a time in the [prediction notebook](main.ipynb).
 - Follow how each stage selects its inputs and writes its outputs in the [Python pipeline](src/pipeline.py).
 - Explore alternative modeling approaches in the [experiment notebooks](experiments/) and inspect the [evaluation figures](visualizations/figures/).
-
-## Dataset
-
-1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data).
-2. Create `data/raw/` in the repository root and extract the 35 CSVs into it.
-3. After installing the Python dependencies, run `python -m pytest -q tests/test_inputs.py` from the repository root to check the dataset.
