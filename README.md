@@ -54,7 +54,7 @@ The same pipeline runs from the command line with `python -m src.pipeline --mode
 
 ## Results and calibration
 
-To evaluate forecast quality on historical games, the project uses the Brier score, the mean squared difference between the predicted win probability and the outcome (1 for a win, 0 for a loss). Lower scores are better.
+Brier score is used to evaluate forecast quality on historical games, the mean squared difference between the predicted win probability and the outcome (1 for a win, 0 for a loss). Lower scores are better.
 
 Across 646 women's tournament games from 2015 through 2025, calibration lowered the historical Brier score from 0.13525 to 0.13501. The improvement varied by period. [Historical validation results](data/reference/final/validation.csv)
 
