@@ -10,8 +10,8 @@
 
 # March Machine Learning Mania 2026
 
-Score: 0.1272030
-Ranking: 311/3462 (Top 10%)
+- Score: 0.1272030
+- Ranking: 311/3462 (Top 10%)
 
 ## How the predictions are built
 
