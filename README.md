@@ -2,11 +2,11 @@
 
 ## Members
 
--Ong Jee Shen
--Renee Teo Rui Ning
--Radinka Shanmuganantham
--Lee Xing Juan Rennie
--Nah Wei Jie
+- Ong Jee Shen
+- Renee Teo Rui Ning
+- Radinka Shanmuganantham
+- Lee Xing Juan Rennie
+- Nah Wei Jie
 
 # March Machine Learning Mania 2026
 
