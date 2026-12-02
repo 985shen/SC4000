@@ -1,6 +1,17 @@
-# Predicting the 2026 NCAA basketball tournaments
+# SC4000 - Machine Learning
 
-SC4000 estimates the probability that each team would win a given matchup in the men's and women's NCAA tournaments. The 2026 submission covers 132,133 possible matchups. Each row contains an `ID` and a `Pred`. For example, a `Pred` of `0.70` for `2026_1101_1102` would give team 1101, the lower-ID team, a 70% chance of beating team 1102.
+## Members
+
+-Ong Jee Shen
+-Renee Teo Rui Ning
+-Radinka Shanmuganantham
+-Lee Xing Juan Rennie
+-Nah Wei Jie
+
+# March Machine Learning Mania 2026
+
+Score: 0.1272030
+Ranking: 311/3462 (Top 10%)
 
 ## How the predictions are built
 
@@ -43,7 +54,7 @@ The same pipeline runs from the command line with `python -m src.pipeline --mode
 
 ## Results and calibration
 
-Replay reproduced all 132,133 archived probabilities exactly. To evaluate forecast quality on historical games, the project uses the Brier score, the mean squared difference between the predicted win probability and the outcome (1 for a win, 0 for a loss). Lower scores are better.
+To evaluate forecast quality on historical games, the project uses the Brier score, the mean squared difference between the predicted win probability and the outcome (1 for a win, 0 for a loss). Lower scores are better.
 
 Across 646 women's tournament games from 2015 through 2025, calibration lowered the historical Brier score from 0.13525 to 0.13501. The improvement varied by period. [Historical validation results](data/reference/final/validation.csv)
 
@@ -63,10 +74,6 @@ The dashed diagonal marks agreement with the observed win rate. For example, a w
 
 ## Dataset
 
-1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data). Sign in and accept the competition rules if prompted, then download the competition archive.
-2. Create `data/raw/` in the repository root and extract the 35 CSVs directly into it. For example, `data/raw/SampleSubmissionStage2.csv` and `data/raw/MMasseyOrdinals.csv` should both exist.
+1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data).
+2. Create `data/raw/` in the repository root and extract the 35 CSVs into it.
 3. After installing the Python dependencies, run `python -m pytest -q tests/test_inputs.py` from the repository root to check the dataset.
-
-The competition dataset is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) licence](https://creativecommons.org/licenses/by/4.0/).
-
-The raw CSVs stay local to your checkout. All credit belongs to the respective original data providers.
