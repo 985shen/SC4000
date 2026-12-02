@@ -34,7 +34,7 @@ flowchart TD
 
 ## Dataset
 
-1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data).
+1. Open the [March Machine Learning Mania 2026 data page on Kaggle](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data) to download the CSVs.
 2. Create `data/raw/` in the repository root and extract the 35 CSVs into it.
 3. After installing the Python dependencies, run `python -m pytest -q tests/test_inputs.py` from the repository root to check the dataset.
 
